@@ -9,7 +9,7 @@
     "postinstall": "nuxt prepare"
   },
   "dependencies": {
-    "@internationalized/date": "^3.5.2",
+    "@internationalized/date": "^3.9.0",
     "radix-vue": "link:../../packages/radix-vue"
   },
   "devDependencies": {
